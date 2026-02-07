@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Fake Review Detector</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Fake Review Detector</h1>
+            <p>Paste a product review below to check if it's genuine or fake.</p>
+        </header>
+
+        <main>
+            <textarea id="reviewInput" placeholder="Enter the review text here..."></textarea>
+            <button id="detectBtn">Analyze Review</button>
+            
+            <div id="result" class="hidden">
+                <span id="predictionResult"></span>
+                <p id="confidenceScore"></p>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 AI Fake Review Detector Project</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
